@@ -29,9 +29,9 @@ Moonlight 0.8.0 gives all seven companions new artwork and refines the editor's 
 
 These two are private, so their links go to my portfolio rather than to source code.
 
-<a href="https://khns.dev/#moonshift-story"><img src="assets/moonshift-night-shift-41s-poster.jpg" alt="Watch the 41-second Moonshift film on khns.dev. A crew of salvage robots working through Reactor Relay." width="560" /></a>
+<a href="https://khns.dev/#moonshift-story"><img src="assets/moonshift-learned-crew-46s-poster.jpg" alt="Watch the 46-second Moonshift film on khns.dev. The recorded paths of four salvage robots across Reactor Relay." width="560" /></a>
 
-- [Moonshift](https://khns.dev/#moonshift-story) is my Godot and Python prototype about salvage robots learning to work as a crew. The current 41-second film follows twelve robots through Reactor Relay and Lattice Freightworks, with teacher-guided coordination and movement trained through demonstrations and PPO. The recorded Reactor run delivered all six loads and extracted all twelve robots. Lattice appears as an excerpt. Fully learned mission coordination is still unfinished.
+- [Moonshift](https://khns.dev/#moonshift-story) is my Godot and Python prototype about salvage robots learning to work as a crew. The current 46-second film shows two evaluation missions on Reactor Relay with four robots. A learned coordinator picks each robot's job and route, a policy trained with demonstrations and PPO moves them, and no teacher runs. Both missions delivered all six loads and extracted every robot. A third development mission timed out, so this coordinator has not passed the full qualification and fully learned mission coordination is still unfinished. The earlier 41-second film with teacher-guided coordination is in the [archive](https://khns.dev/#shipped).
 - [Queuefolk](https://khns.dev/#project/queuefolk) is a co-op workplace comedy about a fictional support queue. Version 0.19.2 is a private alpha, and a newer browser prototype covers the tutorial, support shifts and lodge activities. The redesign is unfinished and online co-op still needs testing.
 
 ### How I work with agents
