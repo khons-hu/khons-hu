@@ -4,26 +4,34 @@ Hi, I'm Patrick. I build small tools and workflows around AI agents, with a focu
 
 By day I'm a **Customer Support Partner L2** at [Luigi's Box](https://www.luigisbox.com/), which builds search and product discovery for online shops. L2 is second-line technical support. I audit implementations, investigate browser and API behaviour, product feeds and analytics, and turn failures into cases engineering can reproduce.
 
-[khns.dev](https://khns.dev/) has project notes, playable demos, a terminal and a multilingual chat guide. Its [source is public](https://github.com/khons-hu/portfolio) too.
+[khns.dev](https://khns.dev/) is my portfolio, kept as a night log: one numbered index of 22 projects with notes you can page through and share, demo videos, a dated release log, a terminal and a chat guide. Its interface reads in 17 languages, and its [source is public](https://github.com/khons-hu/portfolio) too.
 
 ### Current projects
 
 | Project | What it is |
 | --- | --- |
-| [Khonsu Moonlight](https://marketplace.visualstudio.com/items?itemName=khons-hu.khonsu-moonlight) · [source](https://github.com/khons-hu/khonsu-moonlight) | A midnight-navy VS Code theme with seven optional interactive companions, reversible setup tools and matching Vim, Neovim and terminal colors. |
-| [Feedcairn](https://relay.khns.dev/) · [source](https://github.com/khons-hu/feedcairn) | An RSS inbox for AI releases, with saved links, backups and an optional Jev reading order. |
-| [Trialkeep](https://github.com/khons-hu/trialkeep) | Six small tools for agent benchmarks, browser tasks, skill comparisons, release checks, claims and draft review. Failures stay visible. |
-| [Reasonrook](https://solve.khns.dev/) · [source](https://github.com/khons-hu/reasonrook) | Coding, debugging, logic and prompt exercises, with hints when you need them. |
-| [Stakeglass](https://odds.khns.dev/) · [source](https://github.com/khons-hu/stakeglass) | A read-only Polymarket research desk. No trades or wallet connection. |
-| [Lootlatch](https://github.com/khons-hu/lootlatch) | A Steam item watchlist with EUR price checks, fee estimates and local notes. No Steam login. |
-| [Moonhold](https://github.com/khons-hu/moonhold) | An earlier prototype for pausing before sending something impulsive. Set a timer, write, then decide. Notes stay in local browser storage. Source only, with no hosted demo linked. |
+| [Khonsu Moonlight](https://marketplace.visualstudio.com/items?itemName=khons-hu.khonsu-moonlight) · [source](https://github.com/khons-hu/khonsu-moonlight) | A midnight-navy VS Code theme with seven optional interactive companions, reversible setup tools, a focus timer and matching Vim, Neovim and terminal colours. |
+| [Feedcairn](https://relay.khns.dev/) · [source](https://github.com/khons-hu/feedcairn) | An RSS inbox for AI news, releases and service status, with saved links, backups checked before import and an optional Jev reading order. |
+| [Trialkeep](https://github.com/khons-hu/trialkeep) | Six small tools for agent benchmarks, browser tasks, skill comparisons, release checks, claim checks and draft review. Failures stay visible. Source only. |
+| [Reasonrook](https://solve.khns.dev/) · [source](https://github.com/khons-hu/reasonrook) | Coding, debugging, logic, prompt and agent-skill exercises, with hints when you need them. Drafts stay in your browser. |
+| [Stakeglass](https://odds.khns.dev/) · [source](https://github.com/khons-hu/stakeglass) | A read-only Polymarket research desk with a leaderboard, wallet positions and activity, watchlists, notes and a checklist of official AI company sources. No trades or wallet connection. |
+| [Lootlatch](https://github.com/khons-hu/lootlatch) | A Steam item watchlist with EUR price checks, fee estimates and local notes. No Steam login. Source only. |
+| [Moonhold](https://github.com/khons-hu/moonhold) | An earlier prototype for pausing before sending something impulsive. Set a timer, write, then decide. The note and the countdown stay in your browser, even after a reload. Source only. |
 | [Receipts After Dark](https://yfm-po.itch.io/receipts-after-dark) | An early Godot browser game about inspecting evidence and making the call. |
 
-Trialkeep, Reasonrook, Feedcairn, Stakeglass and Lootlatch now share my portfolio's colours, light/dark themes and phone-friendly layouts. Dots, Reasonrook, Feedcairn and Stakeglass have live browser versions, while the Trialkeep and Lootlatch updates are in their public source.
+### Lately
 
-I also measured the small apps in mobile emulation. That led to smaller portfolio previews, streaming guide replies, less CSS in Dots and steadier loading layouts in Reasonrook and Feedcairn.
+- **31 Oct, small upgrades across nine projects.** Each project's existing tests passed and were re-run in a separate review. Not every change was checked visually or on the live site.
+  - Live: Stakeglass exports the shown leaderboard as CSV, Feedcairn gets `/` and `Escape` for search, Reasonrook translates its motion setting, Dots keeps your best score per level and khns.dev opens folded log entries when printing.
+  - In public source: Lootlatch shows the change since the previous price check, Moonhold puts the countdown in the tab title and can undo a cleared note, and Trialkeep's draft check no longer flags plain words like `best`.
+  - On `main`, not yet on the Marketplace: Moonlight's focus timer takes a custom length.
+- **26 Oct, backups that check first.**
+  - Live: Reasonrook, Feedcairn and Stakeglass check a backup before it changes anything and refuse invalid or oversized data. Reasonrook also shows how many drafts an import would replace.
+  - In public source: Trialkeep's claim reviews keep their evidence, its Agent Bench compares two reports side by side, Lootlatch restores more strictly and a Moonhold timer survives a reload.
+- **26 Oct, khns.dev as a night log.** One numbered index for all 22 projects, notes you can page through and a masthead that loads already translated in every language.
+- **7 Oct, Moonlight 0.8.0.** All seven companions got new artwork, and the editor's hints, sticky scroll and focus outlines were refined. [Screenshots and the 64-second demo](https://khns.dev/#project/khonsu-moonlight) · [Release notes](https://github.com/khons-hu/khonsu-moonlight/releases/tag/v0.8.0)
 
-Moonlight 0.8.0 gives all seven companions new artwork and refines the editor's hints, sticky scroll and focus outlines. [Screenshots and the 64-second demo](https://khns.dev/#project/khonsu-moonlight) · [Release notes](https://github.com/khons-hu/khonsu-moonlight/releases/tag/v0.8.0)
+The full dated log is on [khns.dev](https://khns.dev/#shipped).
 
 ### In progress, private
 
@@ -40,13 +48,13 @@ I build and review personal projects with Codex and Claude, reusable skills and 
 
 My latest [Haiku 5.5 vs GPT-6 Luna evaluation](https://github.com/khons-hu/portfolio/tree/main/reports/haiku-luna-2026-10-08) records 192 primary outcomes on 24 frozen synthetic Python and structured-text tasks, with two repeats at Low and Max. It includes failures, timeouts and sanitized evidence. Native desktop Code and Codex CLI use different hosts, tools and context, so the results describe those workflows and have narrow limits.
 
-I also write [practical model reviews on Unbenchmark](https://unbenchmark.com/user/khons-hu?tab=reviews). They cover coding, writing and small agent decisions, with the setup and limits included. The ratings reflect my own usage.
+I also write [practical model reviews on Unbenchmark](https://unbenchmark.com/user/khons-hu?tab=reviews). They cover coding, writing, small agent decisions and an early computer-use test, with the setup and limits included. The ratings reflect my own usage.
 
 ### Earlier work
 
 Master's in Computer Science from TUKE, with a thesis on PPO agents for a multiplayer game and LLM-generated maps. I've also worked on language-learning games, card-personalization software and IBM DOORS NG extensions.
 
-[Dots](https://dots.khns.dev/) · [source](https://github.com/khons-hu/Dots) is a 2023 React and Spring Boot game, now playable in the browser. I recently refreshed its browser interface with matching light/dark themes and phone controls. Guest play needs no account, and reloading starts over. Other older repositories are kept for reference and are not necessarily maintained.
+[Dots](https://dots.khns.dev/) · [source](https://github.com/khons-hu/Dots) is a 2023 React and Spring Boot game, now playable in the browser. I refreshed its browser interface in October with matching light/dark themes and phone controls. Guest play needs no account. Reloading starts a new game, and your best score for each level stays in your browser. Other older repositories are kept for reference and are not necessarily maintained.
 
 ---
 
