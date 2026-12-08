@@ -10,6 +10,7 @@ In my own time I build small tools, mostly with AI coding agents, and the occasi
 
 | Project | What it is |
 | --- | --- |
+| [Feled Stories](https://khns.dev/#feled) | An open-world browser game set in Jesenské (Feled), a real village in southern Slovakia. In development, with a trailer on my site. |
 | [Khonsu Moonlight](https://marketplace.visualstudio.com/items?itemName=khons-hu.khonsu-moonlight) · [source](https://github.com/khons-hu/khonsu-moonlight) | A midnight-navy VS Code theme with optional editor pets and matching terminal colours. |
 | [Feedcairn](https://relay.khns.dev/) · [source](https://github.com/khons-hu/feedcairn) | An RSS inbox for AI news, releases and service status. |
 | [Reasonrook](https://solve.khns.dev/) · [source](https://github.com/khons-hu/reasonrook) | Practice exercises for coding, debugging, logic and prompts, with hints. |
